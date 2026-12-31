@@ -1,0 +1,20 @@
+Package: BayesDensity
+Version: 1.0
+Date: 2026-12-31
+Title: Bayesian inference for the log density function 
+Authors@R: c( 
+  person("Douglas", "Nychka",role = c("aut", "cre")),
+  person("Kulikova", "Olga", role = c("aut"))
+  ) 
+Author: Douglas Nychka [aut, cre]
+Maintainer: Douglas Nychka <nychka@mines.edu>
+Description: A log density estimate for positive 
+ and continuous distributions that assumes exponential 
+ right tail behaviour and a Gaussian process for the 
+ bulk of the log density function. The Gaussian process
+ is modeled as compacted supported basis functions to preserve
+ the linear extrapolation of the log density. 
+License: GPL (>= 2)
+Depends: R (>= 4.1),fields, mgcv
+NeedsCompilation: no
+Packaged: 2026-12-13; nychka

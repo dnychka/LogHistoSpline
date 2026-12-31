@@ -1,0 +1,9 @@
+
+
+exportPattern("^[^\\.]")
+S3method(plot,BayesDensity)
+S3method(print,BayesDensity)
+importFrom("graphics", "abline", "hist", "lines")
+importFrom("fields","splint","xline","Rad.cov","sreg", "stats")
+importFrom("stats", "approx", "poisson", "predict", "runif", "lm")
+importFrom("mgcv", "gam")
